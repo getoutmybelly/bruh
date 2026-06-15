@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affordable Single-Story Triplex — Southern Illinois</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Roboto+Mono:wght@400;500&display=swap');
+
+  :root {
+    --ink: #1c1c1c;
+    --paper: #f5f3ef;
+    --white: #fdfcfa;
+    --slate: #4a5568;
+    --muted: #8a8f99;
+    --rule: #d6d1c8;
+    --accent: #2e6b3e; /* forest green — practical, grounded */
+    --accent-light: #dceee2;
+    --amber: #b8742a;
+    --amber-light: #f0e2cc;
+    --tag-bg: #eceae4;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; background: var(--paper); color: var(--ink); font-size: 14px; line-height: 1.65; }
+
+  .cover {
+    background: #1c2b22;
+    color: #f5f3ef;
+    padding: 56px 48px 52px;
+  }
+  .cover-eye {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 10px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: #6ab87a;
+    margin-bottom: 18px;
+  }
+  .cover-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(28px,5vw,48px);
+    line-height: 1.1;
+    margin-bottom: 6px;
+  }
+  .cover-sub {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: clamp(15px,2.5vw,22px);
+    color: rgba(245,243,239,.5);
+    margin-bottom: 36px;
+  }
+  .cover-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px;
+    border-top: 1px solid rgba(255,255,255,.1);
+    padding-top: 28px;
+  }
+  .stat label { display:block; font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.35); margin-bottom:4px; }
+  .stat span { font-size:15px; font-weight:500; }
+
+  .page { max-width: 940px; margin: 0 auto; padding: 0 28px; }
+  section { padding: 52px 0 0; }
+  section:last-child { padding-bottom: 72px; }
+
+  .eyebrow {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 10px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 24px;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+  }
+  h3 {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--slate);
+    margin: 24px 0 10px;
+  }
+  p { color: var(--slate); margin-bottom: 10px; }
+  ul { margin-left: 18px; color: var(--slate); margin-bottom: 10px; }
+  ul li { margin-bottom: 4px; }
+
+  .draw {
+    background: var(--white);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 28px 24px;
+    margin: 16px 0;
+    overflow-x: auto;
+  }
+  .draw-title {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 9px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+    margin-bottom: 18px;
+  }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(160px,1fr)); gap: 14px; margin: 20px 0; }
+  .card { background: var(--white); border: 1px solid var(--rule); border-radius: 3px; padding: 18px; }
+  .card-n { font-family: 'DM Serif Display', serif; font-size: 30px; color: var(--accent); line-height: 1; margin-bottom: 4px; }
+  .card-l { font-size: 11px; font-weight: 600; color: var(--slate); }
+  .card-s { font-size: 10px; color: var(--muted); margin-top: 3px; }
+
+  table { width:100%; border-collapse:collapse; margin:16px 0; font-size:13px; }
+  th { background: #1c2b22; color: #f5f3ef; text-align:left; padding:9px 13px; font-weight:500; letter-spacing:.03em; }
+  td { padding:9px 13px; border-bottom:1px solid var(--rule); color:var(--slate); }
+  tr:nth-child(even) td { background: var(--white); }
+  tr.tot td { background: var(--accent-light); font-weight:600; color:var(--ink); border-bottom:2px solid var(--accent); }
+  .nr { text-align:right; font-family:'Roboto Mono',monospace; }
+
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:16px 0; }
+  .fi { background:var(--white); border-left:3px solid var(--accent); padding:12px 16px; border-radius:0 3px 3px 0; }
+  .fi strong { display:block; font-size:12px; font-weight:600; color:var(--ink); margin-bottom:3px; }
+  .fi span { font-size:12px; color:var(--slate); }
+
+  .note { background:var(--amber-light); border-left:3px solid var(--amber); padding:12px 16px; border-radius:0 3px 3px 0; font-size:12.5px; color:#7a4e1a; margin:16px 0; }
+  .note strong { font-weight:600; }
+
+  .tags { display:flex; flex-wrap:wrap; gap:7px; margin:14px 0; }
+  .tag { background:var(--tag-bg); border-radius:3px; padding:3px 9px; font-size:11px; font-weight:500; color:var(--slate); }
+  .tag.g { background:var(--accent-light); color:var(--accent); }
+  .tag.a { background:var(--amber-light); color:var(--amber); }
+
+  .savings-list { list-style:none; margin:0; padding:0; }
+  .savings-list li { display:flex; align-items:baseline; gap:10px; padding:8px 0; border-bottom:1px solid var(--rule); font-size:13px; color:var(--slate); }
+  .savings-list li:last-child { border:none; }
+  .savings-list li::before { content:'$'; color:var(--accent); font-weight:600; font-size:14px; flex-shrink:0; }
+  .savings-est { margin-left:auto; font-family:'Roboto Mono',monospace; font-size:12px; color:var(--accent); white-space:nowrap; }
+
+  hr.rule { border:none; border-top:1px solid var(--rule); margin:36px 0 0; }
+  .fine { font-size:11px; color:#aaa; text-align:center; margin-top:20px; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="page">
+    <div class="cover-eye">Affordable Construction Concept — Single Story</div>
+    <div class="cover-title">Southern Illinois<br>Economy Triplex</div>
+    <div class="cover-sub">Three 1BR/1BA · One Continuous Roof · Slab Foundation</div>
+    <div class="cover-stats">
+      <div class="stat"><label>Footprint</label><span>45′ × 80′</span></div>
+      <div class="stat"><label>Units</label><span>3 × 1BR/1BA</span></div>
+      <div class="stat"><label>Per Unit</label><span>≈ 880 SF</span></div>
+      <div class="stat"><label>Total Heated</label><span>≈ 2,640 SF</span></div>
+      <div class="stat"><label>Est. Build Cost</label><span>$330K – $430K</span></div>
+      <div class="stat"><label>Cost / SF</label><span>$125 – $163</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+
+<!-- ══════════════════════════════════
+     SUMMARY
+══════════════════════════════════ -->
+<section>
+  <div class="eyebrow">01 — Overview</div>
+  <h2>Design Summary</h2>
+  <p>This concept strips the triplex to its most economical form: one rectangular slab, one continuous ridge, three identical units, no wasted space. Every cost-saving decision is intentional — shared plumbing walls, standard truss spans, stock doors and windows, and a roofline simple enough that any regional framing crew can complete it in days rather than weeks.</p>
+  <p>From the street, the building reads as three attached homes with individual covered porches and entries. Inside, each unit flows front-to-back in a practical sequence tenants can furnish easily. The design targets workforce renters, retirees, and single adults in the Southern Illinois market.</p>
+
+  <div class="cards">
+    <div class="card"><div class="card-n">880</div><div class="card-l">SF per unit</div><div class="card-s">Heated / conditioned</div></div>
+    <div class="card"><div class="card-n">2,640</div><div class="card-l">Total heated SF</div><div class="card-s">All three units</div></div>
+    <div class="card"><div class="card-n">3,600</div><div class="card-l">Footprint SF</div><div class="card-s">45′ × 80′ slab</div></div>
+    <div class="card"><div class="card-n">1</div><div class="card-l">Roof ridge</div><div class="card-s">Continuous — no valleys</div></div>
+    <div class="card"><div class="card-n">0</div><div class="card-l">Interior hallways</div><div class="card-s">All direct entry</div></div>
+    <div class="card"><div class="card-n">6</div><div class="card-l">Parking spaces</div><div class="card-s">2 per unit</div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     SITE PLAN
+══════════════════════════════════ -->
+<section>
+  <div class="eyebrow">02 — Site Plan</div>
+  <h2>Site Plan &amp; Parking Layout</h2>
+  <p>The 80-foot frontage is divided into three equal 20-foot bays. Each bay has a 20-foot-wide concrete driveway (two-car tandem or side-by-side depending on lot depth) and a 4-foot sidewalk connecting directly to the front porch. The rear of each unit opens onto a small 10×10 concrete patio.</p>
+
+  <div class="draw">
+    <div class="draw-title">Site Plan — Not to Scale · North = Top</div>
+    <svg viewBox="0 0 720 480" width="100%" style="max-width:720px;display:block;margin:0 auto">
+      <rect x="0" y="0" width="720" height="480" fill="#edeae3"/>
+
+      <!-- Street -->
+      <rect x="0" y="446" width="720" height="34" fill="#ccc8bf"/>
+      <text x="360" y="467" text-anchor="middle" font-size="11" fill="#888" letter-spacing="3" font-family="'Roboto Mono',monospace">STREET</text>
+
+      <!-- Lot boundary -->
+      <rect x="24" y="18" width="672" height="420" fill="none" stroke="#bbb" stroke-width="1.2" stroke-dasharray="5,4"/>
+      <text x="27" y="30" font-size="8" fill="#bbb" font-family="'Roboto Mono',monospace">PROPERTY LINE</text>
+
+      <!-- Rear patios -->
+      <rect x="72" y="28" width="142" height="54" fill="#d6d1c6" stroke="#aaa" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <text x="143" y="59" text-anchor="middle" font-size="9" fill="#777" font-family="'Roboto Mono',monospace">PATIO A  10×10</text>
+      <rect x="289" y="28" width="142" height="54" fill="#d6d1c6" stroke="#aaa" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <text x="360" y="59" text-anchor="middle" font-size="9" fill="#777" font-family="'Roboto Mono',monospace">PATIO B  10×10</text>
+      <rect x="506" y="28" width="142" height="54" fill="#d6d1c6" stroke="#aaa" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <text x="577" y="59" text-anchor="middle" font-size="9" fill="#777" font-family="'Roboto Mono',monospace">PATIO C  10×10</text>
+
+      <!-- Building -->
+      <rect x="60" y="82" width="600" height="216" fill="#ddd8cd" stroke="#1c1c1c" stroke-width="2.5"/>
+
+      <!-- Party walls -->
+      <line x1="260" y1="82" x2="260" y2="298" stroke="#1c1c1c" stroke-width="2.5"/>
+      <line x1="460" y1="82" x2="460" y2="298" stroke="#1c1c1c" stroke-width="2.5"/>
+
+      <!-- Unit labels -->
+      <text x="160" y="196" text-anchor="middle" font-size="12" fill="#3a3a3a" font-family="'Inter',sans-serif" font-weight="500">UNIT A</text>
+      <text x="360" y="196" text-anchor="middle" font-size="12" fill="#3a3a3a" font-family="'Inter',sans-serif" font-weight="500">UNIT B</text>
+      <text x="560" y="196" text-anchor="middle" font-size="12" fill="#3a3a3a" font-family="'Inter',sans-serif" font-weight="500">UNIT C</text>
+      <text x="160" y="212" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">≈880 SF</text>
+      <text x="360" y="212" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">≈880 SF</text>
+      <text x="560" y="212" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">≈880 SF</text>
+
+      <!-- Covered porches -->
+      <rect x="96" y="298" width="128" height="40" fill="#d0ccc0" stroke="#999" stroke-width="0.8" stroke-dasharray="4,3"/>
+      <text x="160" y="322" text-anchor="middle" font-size="9" fill="#777" font-family="'Roboto Mono',monospace">PORCH A</text>
+      <rect x="296" y="298" width="128" height="40" fill="#d0ccc0" stroke="#999" stroke-width="0.8" stroke-dasharray="4,3"/>
+      <text x="360" y="322" text-anchor="middle" font-size="9" fill="#777" font-family="'Roboto Mono',monospace">PORCH B</text>
+      <rect x="496" y="298" width="128" height="40" fill="#d0ccc0" stroke="#999" stroke-width="0.8" stroke-dasharray="4,3"/>
+      <text x="560" y="322" text-anchor="middle" font-size="9" fill="#777" font-family="'Roboto Mono',monospace">PORCH C</text>
+
+      <!-- Front sidewalks -->
+      <rect x="152" y="338" width="16" height="52" fill="#c4bfb4" stroke="#aaa" stroke-width="0.5"/>
+      <rect x="352" y="338" width="16" height="52" fill="#c4bfb4" stroke="#aaa" stroke-width="0.5"/>
+      <rect x="552" y="338" width="16" height="52" fill="#c4bfb4" stroke="#aaa" stroke-width="0.5"/>
+
+      <!-- Driveways -->
+      <rect x="72" y="390" width="176" height="54" fill="#bfbbb0" stroke="#999" stroke-width="0.8"/>
+      <text x="160" y="418" text-anchor="middle" font-size="9" fill="#666" font-family="'Roboto Mono',monospace">DRIVEWAY A · 20′ wide</text>
+      <text x="160" y="431" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">2 cars</text>
+
+      <rect x="272" y="390" width="176" height="54" fill="#bfbbb0" stroke="#999" stroke-width="0.8"/>
+      <text x="360" y="418" text-anchor="middle" font-size="9" fill="#666" font-family="'Roboto Mono',monospace">DRIVEWAY B · 20′ wide</text>
+      <text x="360" y="431" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">2 cars</text>
+
+      <rect x="472" y="390" width="176" height="54" fill="#bfbbb0" stroke="#999" stroke-width="0.8"/>
+      <text x="560" y="418" text-anchor="middle" font-size="9" fill="#666" font-family="'Roboto Mono',monospace">DRIVEWAY C · 20′ wide</text>
+      <text x="560" y="431" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">2 cars</text>
+
+      <!-- Mailbox cluster -->
+      <rect x="336" y="382" width="48" height="8" fill="#2e6b3e" rx="1"/>
+      <text x="360" y="378" text-anchor="middle" font-size="8" fill="#2e6b3e" font-family="'Roboto Mono',monospace">✉ MAILBOXES</text>
+
+      <!-- Dimension — width -->
+      <line x1="60" y1="66" x2="660" y2="66" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="60" y1="61" x2="60" y2="71" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="660" y1="61" x2="660" y2="71" stroke="#2e6b3e" stroke-width="1"/>
+      <text x="360" y="61" text-anchor="middle" font-size="9" fill="#2e6b3e" font-family="'Roboto Mono',monospace">80′ — 0″</text>
+
+      <!-- Dimension — depth -->
+      <line x1="690" y1="82" x2="690" y2="298" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="685" y1="82" x2="695" y2="82" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="685" y1="298" x2="695" y2="298" stroke="#2e6b3e" stroke-width="1"/>
+      <text x="706" y="196" text-anchor="middle" font-size="9" fill="#2e6b3e" font-family="'Roboto Mono',monospace" transform="rotate(90,706,196)">45′ — 0″</text>
+
+      <!-- Compass -->
+      <circle cx="694" cy="48" r="14" fill="none" stroke="#bbb" stroke-width="1"/>
+      <polygon points="694,30 690,48 694,45 698,48" fill="#1c1c1c"/>
+      <text x="694" y="28" text-anchor="middle" font-size="8" fill="#1c1c1c" font-weight="600" font-family="'Roboto Mono',monospace">N</text>
+    </svg>
+  </div>
+
+  <div class="tags">
+    <span class="tag">Shared mailbox cluster saves individual post cost</span>
+    <span class="tag">20′ driveways · side-by-side parking</span>
+    <span class="tag">Rear patios 10×10 concrete</span>
+    <span class="tag">4″ concrete sidewalk per unit</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     OVERALL FLOOR PLAN
+══════════════════════════════════ -->
+<section>
+  <div class="eyebrow">03 — Building Floor Plan</div>
+  <h2>Overall Triplex Floor Plan — All Three Units</h2>
+  <p>All plumbing is stacked on the two party walls. Bathrooms and laundry closets for adjacent units share the same wall, minimizing the total linear footage of drain and supply runs. This is the single largest plumbing cost-saving decision in the design.</p>
+
+  <div class="draw">
+    <div class="draw-title">Overall Building Floor Plan · 80′ × 45′ · All Plumbing on Party Walls</div>
+    <svg viewBox="0 0 740 370" width="100%" style="max-width:740px;display:block;margin:0 auto">
+      <rect x="0" y="0" width="740" height="370" fill="#edeae3"/>
+
+      <!-- NORTH label -->
+      <text x="706" y="30" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">↑ STREET</text>
+
+      <!-- Building outline -->
+      <rect x="20" y="44" width="700" height="274" fill="#e2ddd5" stroke="#1c1c1c" stroke-width="2.5"/>
+
+      <!-- Party walls (structural + plumbing) -->
+      <rect x="253" y="44" width="8" height="274" fill="#1c1c1c"/>
+      <rect x="479" y="44" width="8" height="274" fill="#1c1c1c"/>
+
+      <!-- ── UNIT A ── -->
+      <!-- Living -->
+      <rect x="20" y="44" width="233" height="90" fill="#ddd8cc"/>
+      <text x="136" y="93" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">LIVING ROOM</text>
+      <text x="136" y="108" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">13′ × 14′</text>
+
+      <!-- Kitchen + Dining -->
+      <rect x="20" y="134" width="150" height="86" fill="#d8d3c8"/>
+      <text x="95" y="175" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">KITCHEN /</text>
+      <text x="95" y="188" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">DINING</text>
+
+      <!-- Bath + Laundry on party wall -->
+      <rect x="170" y="134" width="83" height="86" fill="#ccc8bc" stroke="#aaa" stroke-width="0.8"/>
+      <text x="211" y="172" text-anchor="middle" font-size="9" fill="#555" font-family="'Inter',sans-serif">BATH</text>
+      <text x="211" y="184" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">+LNDY</text>
+      <!-- Plumbing wall marker -->
+      <rect x="248" y="134" width="5" height="86" fill="#2e6b3e" opacity=".4"/>
+
+      <!-- Bedroom -->
+      <rect x="20" y="220" width="190" height="98" fill="#ddd8cc"/>
+      <text x="115" y="268" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">BEDROOM</text>
+      <text x="115" y="281" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">13′ × 14′</text>
+
+      <!-- WIC -->
+      <rect x="210" y="220" width="43" height="98" fill="#ccc8bc" stroke="#aaa" stroke-width="0.8"/>
+      <text x="231" y="269" text-anchor="middle" font-size="8" fill="#555" font-family="'Inter',sans-serif">WIC</text>
+
+      <!-- Porch A dashed -->
+      <rect x="62" y="318" width="128" height="26" fill="none" stroke="#888" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <text x="126" y="334" text-anchor="middle" font-size="8" fill="#888" font-family="'Roboto Mono',monospace">PORCH</text>
+
+      <!-- Unit A label -->
+      <text x="136" y="57" text-anchor="middle" font-size="9" fill="#2e6b3e" font-weight="600" font-family="'Roboto Mono',monospace" letter-spacing="2">UNIT A</text>
+
+      <!-- ── UNIT B ── -->
+      <!-- mirror: living on right -->
+      <rect x="261" y="44" width="218" height="90" fill="#ddd8cc"/>
+      <text x="370" y="93" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">LIVING ROOM</text>
+      <text x="370" y="108" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">13′ × 14′</text>
+
+      <!-- Bath + Laundry near left party wall -->
+      <rect x="261" y="134" width="83" height="86" fill="#ccc8bc" stroke="#aaa" stroke-width="0.8"/>
+      <text x="302" y="172" text-anchor="middle" font-size="9" fill="#555" font-family="'Inter',sans-serif">BATH</text>
+      <text x="302" y="184" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">+LNDY</text>
+      <rect x="261" y="134" width="5" height="86" fill="#2e6b3e" opacity=".4"/>
+
+      <!-- Kitchen + Dining -->
+      <rect x="344" y="134" width="135" height="86" fill="#d8d3c8"/>
+      <text x="411" y="175" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">KITCHEN /</text>
+      <text x="411" y="188" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">DINING</text>
+      <rect x="474" y="134" width="5" height="86" fill="#2e6b3e" opacity=".4"/>
+
+      <!-- WIC left -->
+      <rect x="261" y="220" width="43" height="98" fill="#ccc8bc" stroke="#aaa" stroke-width="0.8"/>
+      <text x="282" y="269" text-anchor="middle" font-size="8" fill="#555" font-family="'Inter',sans-serif">WIC</text>
+
+      <!-- Bedroom -->
+      <rect x="304" y="220" width="175" height="98" fill="#ddd8cc"/>
+      <text x="391" y="268" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">BEDROOM</text>
+      <text x="391" y="281" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">13′ × 14′</text>
+
+      <rect x="296" y="318" width="148" height="26" fill="none" stroke="#888" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <text x="370" y="334" text-anchor="middle" font-size="8" fill="#888" font-family="'Roboto Mono',monospace">PORCH</text>
+      <text x="370" y="57" text-anchor="middle" font-size="9" fill="#2e6b3e" font-weight="600" font-family="'Roboto Mono',monospace" letter-spacing="2">UNIT B</text>
+
+      <!-- ── UNIT C ── -->
+      <rect x="487" y="44" width="233" height="90" fill="#ddd8cc"/>
+      <text x="603" y="93" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">LIVING ROOM</text>
+      <text x="603" y="108" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">13′ × 14′</text>
+
+      <rect x="487" y="134" width="83" height="86" fill="#ccc8bc" stroke="#aaa" stroke-width="0.8"/>
+      <text x="528" y="172" text-anchor="middle" font-size="9" fill="#555" font-family="'Inter',sans-serif">BATH</text>
+      <text x="528" y="184" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">+LNDY</text>
+      <rect x="487" y="134" width="5" height="86" fill="#2e6b3e" opacity=".4"/>
+
+      <rect x="570" y="134" width="150" height="86" fill="#d8d3c8"/>
+      <text x="645" y="175" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">KITCHEN /</text>
+      <text x="645" y="188" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">DINING</text>
+
+      <rect x="487" y="220" width="43" height="98" fill="#ccc8bc" stroke="#aaa" stroke-width="0.8"/>
+      <text x="508" y="269" text-anchor="middle" font-size="8" fill="#555" font-family="'Inter',sans-serif">WIC</text>
+
+      <rect x="530" y="220" width="190" height="98" fill="#ddd8cc"/>
+      <text x="625" y="268" text-anchor="middle" font-size="10" fill="#555" font-family="'Inter',sans-serif">BEDROOM</text>
+      <text x="625" y="281" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">13′ × 14′</text>
+
+      <rect x="530" y="318" width="128" height="26" fill="none" stroke="#888" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <text x="594" y="334" text-anchor="middle" font-size="8" fill="#888" font-family="'Roboto Mono',monospace">PORCH</text>
+      <text x="603" y="57" text-anchor="middle" font-size="9" fill="#2e6b3e" font-weight="600" font-family="'Roboto Mono',monospace" letter-spacing="2">UNIT C</text>
+
+      <!-- Legend -->
+      <rect x="20" y="354" width="10" height="8" fill="#2e6b3e" opacity=".4"/>
+      <text x="34" y="362" font-size="8" fill="#2e6b3e" font-family="'Roboto Mono',monospace">PLUMBING WALL (shared)</text>
+      <rect x="220" y="354" width="10" height="8" fill="#ccc8bc" stroke="#aaa" stroke-width="0.5"/>
+      <text x="234" y="362" font-size="8" fill="#777" font-family="'Roboto Mono',monospace">BATH / WIC / LAUNDRY</text>
+      <rect x="450" y="354" width="10" height="8" fill="#d8d3c8"/>
+      <text x="464" y="362" font-size="8" fill="#777" font-family="'Roboto Mono',monospace">KITCHEN / DINING</text>
+    </svg>
+  </div>
+
+  <div class="note"><strong>Plumbing strategy:</strong> All bathrooms and laundry connections for Units A and B share the left party wall; Units B and C share the right party wall. This clusters all drain lines within 8 feet of the slab center, reducing rough plumbing labor by an estimated 25–35% versus distributed layouts.</div>
+</section>
+
+<!-- ══════════════════════════════════
+     TYPICAL UNIT PLAN
+══════════════════════════════════ -->
+<section>
+  <div class="eyebrow">04 — Unit Floor Plan</div>
+  <h2>Typical Unit Floor Plan — 880 SF</h2>
+  <p>The unit runs front-to-back in a clean rectangle: living at front, kitchen and bath in the middle, bedroom at rear. No hallway waste. The bathroom and laundry closet share a single wet wall with the adjacent unit, minimizing plumbing runs. All dimensions use standard framing increments to avoid custom cuts.</p>
+
+  <div class="draw">
+    <div class="draw-title">Typical Unit · 26′ — 8″ wide × 33′ — 0″ deep · ≈ 880 SF Heated</div>
+    <svg viewBox="0 0 500 580" width="100%" style="max-width:480px;display:block;margin:0 auto">
+      <rect x="0" y="0" width="500" height="580" fill="#edeae3"/>
+
+      <!-- Outer walls -->
+      <rect x="60" y="30" width="340" height="450" fill="#e2ddd5" stroke="#1c1c1c" stroke-width="3"/>
+
+      <!-- ── FRONT PORCH (dashed, unheated) ── -->
+      <rect x="96" y="480" width="228" height="54" fill="#d4cfc4" stroke="#888" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="210" y="511" text-anchor="middle" font-size="10" fill="#777" font-family="'Inter',sans-serif">COVERED PORCH  8′ deep</text>
+      <!-- columns -->
+      <rect x="96" y="480" width="6" height="54" fill="#b8b4aa"/>
+      <rect x="318" y="480" width="6" height="54" fill="#b8b4aa"/>
+
+      <!-- Front door -->
+      <rect x="188" y="474" width="44" height="8" fill="#2a2a2a" rx="1"/>
+      <text x="210" y="471" text-anchor="middle" font-size="8" fill="#2e6b3e" font-family="'Roboto Mono',monospace">FRONT ENTRY</text>
+
+      <!-- ── LIVING ROOM ── -->
+      <rect x="60" y="30" width="340" height="148" fill="#ddd9cd"/>
+      <text x="230" y="100" text-anchor="middle" font-size="12" fill="#3a3a3a" font-family="'Inter',sans-serif" font-weight="500">LIVING ROOM</text>
+      <text x="230" y="116" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">13′ — 4″ × 11′ — 0″ = 147 SF</text>
+      <!-- sofa sketch -->
+      <rect x="78" y="150" width="80" height="20" fill="#c8c3b8" rx="2" stroke="#aaa" stroke-width="0.7"/>
+      <rect x="78" y="147" width="12" height="23" fill="#c8c3b8" rx="1" stroke="#aaa" stroke-width="0.7"/>
+      <rect x="146" y="147" width="12" height="23" fill="#c8c3b8" rx="1" stroke="#aaa" stroke-width="0.7"/>
+      <!-- windows front -->
+      <rect x="60" y="80" width="5" height="46" fill="#b2cfe0" stroke="#5588aa" stroke-width="0.7"/>
+      <rect x="335" y="80" width="5" height="46" fill="#b2cfe0" stroke="#5588aa" stroke-width="0.7"/>
+      <rect x="110" y="27" width="70" height="5" fill="#b2cfe0" stroke="#5588aa" stroke-width="0.7"/>
+      <rect x="280" y="27" width="70" height="5" fill="#b2cfe0" stroke="#5588aa" stroke-width="0.7"/>
+
+      <!-- DIVIDER wall living / middle -->
+      <line x1="60" y1="178" x2="400" y2="178" stroke="#1c1c1c" stroke-width="2.5"/>
+
+      <!-- ── KITCHEN / DINING ── -->
+      <rect x="60" y="178" width="200" height="118" fill="#d8d3c8"/>
+      <text x="160" y="230" text-anchor="middle" font-size="11" fill="#3a3a3a" font-family="'Inter',sans-serif">KITCHEN / DINING</text>
+      <text x="160" y="244" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">10′ × 9′ + dining nook</text>
+      <!-- counter along top -->
+      <rect x="68" y="186" width="120" height="18" fill="#c0bbb0" stroke="#aaa" stroke-width="0.7"/>
+      <!-- counter along left -->
+      <rect x="60" y="186" width="14" height="80" fill="#c0bbb0" stroke="#aaa" stroke-width="0.7"/>
+      <!-- table -->
+      <rect x="116" y="252" width="80" height="36" fill="#ccc7bb" rx="2" stroke="#aaa" stroke-width="0.7"/>
+
+      <!-- ── BATH + LAUNDRY ── (shared plumbing wall right side) -->
+      <rect x="260" y="178" width="140" height="118" fill="#ccc8bc" stroke="#888" stroke-width="1"/>
+      <!-- Bath zone -->
+      <rect x="260" y="178" width="140" height="78" fill="#ccc8bc"/>
+      <text x="330" y="216" text-anchor="middle" font-size="10" fill="#444" font-family="'Inter',sans-serif">BATHROOM</text>
+      <text x="330" y="228" text-anchor="middle" font-size="8" fill="#888" font-family="'Roboto Mono',monospace">10′ — 6″ × 6′</text>
+      <!-- shower -->
+      <rect x="268" y="186" width="48" height="38" fill="#beb9ae" rx="2" stroke="#aaa" stroke-width="0.7"/>
+      <text x="292" y="210" text-anchor="middle" font-size="7" fill="#777" font-family="'Roboto Mono',monospace">SHOWER</text>
+      <!-- vanity -->
+      <rect x="320" y="186" width="36" height="16" fill="#beb9ae" stroke="#aaa" stroke-width="0.7"/>
+      <!-- toilet -->
+      <ellipse cx="371" cy="220" rx="12" ry="16" fill="#beb9ae" stroke="#aaa" stroke-width="0.7"/>
+      <!-- Laundry closet -->
+      <rect x="260" y="256" width="140" height="40" fill="#c4c0b4" stroke="#888" stroke-width="0.8"/>
+      <text x="330" y="280" text-anchor="middle" font-size="9" fill="#555" font-family="'Inter',sans-serif">LAUNDRY CLOSET</text>
+      <!-- W/D -->
+      <circle cx="296" cy="272" r="10" fill="#b4b0a6" stroke="#aaa" stroke-width="0.7"/>
+      <circle cx="322" cy="272" r="10" fill="#b4b0a6" stroke="#aaa" stroke-width="0.7"/>
+
+      <!-- DIVIDER middle / bedroom -->
+      <line x1="60" y1="296" x2="400" y2="296" stroke="#1c1c1c" stroke-width="2.5"/>
+
+      <!-- ── BEDROOM ── -->
+      <rect x="60" y="296" width="260" height="184" fill="#ddd9cd"/>
+      <text x="190" y="382" text-anchor="middle" font-size="12" fill="#3a3a3a" font-family="'Inter',sans-serif" font-weight="500">BEDROOM</text>
+      <text x="190" y="398" text-anchor="middle" font-size="8" fill="#888" font-family="'Roboto Mono',monospace">13′ × 14′ = 182 SF</text>
+      <!-- bed -->
+      <rect x="80" y="306" width="70" height="56" fill="#c8c3b8" rx="2" stroke="#aaa" stroke-width="0.7"/>
+      <rect x="80" y="306" width="70" height="14" fill="#bcb7ac" rx="2" stroke="#aaa" stroke-width="0.7"/>
+      <!-- windows rear -->
+      <rect x="60" y="330" width="5" height="50" fill="#b2cfe0" stroke="#5588aa" stroke-width="0.7"/>
+      <rect x="120" y="477" width="80" height="5" fill="#b2cfe0" stroke="#5588aa" stroke-width="0.7"/>
+
+      <!-- Rear door -->
+      <rect x="188" y="474" width="44" height="8" fill="#2a2a2a" rx="1"/>
+      <!-- (reuse slot for rear) -->
+      <rect x="188" y="27" width="44" height="5" fill="#2a2a2a" rx="1"/>
+      <text x="210" y="22" text-anchor="middle" font-size="8" fill="#b8742a" font-family="'Roboto Mono',monospace">REAR DOOR → PATIO</text>
+
+      <!-- ── WALK-IN CLOSET ── -->
+      <rect x="320" y="296" width="80" height="184" fill="#ccc8bc" stroke="#888" stroke-width="0.8"/>
+      <text x="360" y="384" text-anchor="middle" font-size="9" fill="#555" font-family="'Inter',sans-serif">WALK-IN</text>
+      <text x="360" y="396" text-anchor="middle" font-size="9" fill="#555" font-family="'Inter',sans-serif">CLOSET</text>
+      <text x="360" y="408" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">6×8</text>
+
+      <!-- Dimension lines -->
+      <line x1="46" y1="30" x2="46" y2="480" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="41" y1="30" x2="51" y2="30" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="41" y1="480" x2="51" y2="480" stroke="#2e6b3e" stroke-width="1"/>
+      <text x="24" y="258" text-anchor="middle" font-size="8" fill="#2e6b3e" font-family="'Roboto Mono',monospace" transform="rotate(-90,24,258)">33′ — 0″ heated depth</text>
+
+      <line x1="60" y1="554" x2="400" y2="554" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="60" y1="549" x2="60" y2="559" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="400" y1="549" x2="400" y2="559" stroke="#2e6b3e" stroke-width="1"/>
+      <text x="230" y="568" text-anchor="middle" font-size="8" fill="#2e6b3e" font-family="'Roboto Mono',monospace">26′ — 8″ wide</text>
+
+      <!-- Plumbing wall highlight -->
+      <rect x="395" y="178" width="5" height="118" fill="#2e6b3e" opacity=".5"/>
+      <text x="464" y="240" text-anchor="middle" font-size="7" fill="#2e6b3e" font-family="'Roboto Mono',monospace" transform="rotate(90,464,240)">PLUMBING WALL →</text>
+    </svg>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FRONT + REAR ELEVATIONS
+══════════════════════════════════ -->
+<section>
+  <div class="eyebrow">05 — Elevations</div>
+  <h2>Front &amp; Rear Elevations</h2>
+
+  <div class="draw">
+    <div class="draw-title">Front Elevation — Street View · One Continuous Ridge · Three Entry Gables</div>
+    <svg viewBox="0 0 720 240" width="100%" style="max-width:720px;display:block;margin:0 auto">
+      <rect x="0" y="0" width="720" height="240" fill="#edeae3"/>
+
+      <!-- Ground -->
+      <line x1="0" y1="208" x2="720" y2="208" stroke="#666" stroke-width="1.5"/>
+
+      <!-- Main continuous roof -->
+      <polygon points="20,120 360,46 700,120" fill="#b8b3a8" stroke="#888" stroke-width="1.2"/>
+      <!-- Ridge line visible -->
+      <line x1="20" y1="120" x2="700" y2="120" stroke="#888" stroke-width="0" />
+
+      <!-- Main wall -->
+      <rect x="20" y="120" width="680" height="88" fill="#d6d1c6" stroke="#888" stroke-width="1.2"/>
+      <!-- Lap siding lines -->
+      <line x1="20" y1="130" x2="700" y2="130" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="140" x2="700" y2="140" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="150" x2="700" y2="150" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="160" x2="700" y2="160" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="170" x2="700" y2="170" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="180" x2="700" y2="180" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="190" x2="700" y2="190" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="200" x2="700" y2="200" stroke="#c8c4ba" stroke-width="0.7"/>
+
+      <!-- Unit divisions (subtle) -->
+      <line x1="247" y1="120" x2="247" y2="208" stroke="#aaa8a0" stroke-width="1" stroke-dasharray="3,2"/>
+      <line x1="473" y1="120" x2="473" y2="208" stroke="#aaa8a0" stroke-width="1" stroke-dasharray="3,2"/>
+
+      <!-- Entry gable / porch roofs - Unit A -->
+      <polygon points="62,162 133,134 204,162" fill="#aaa59a" stroke="#888" stroke-width="1"/>
+      <!-- Porch body -->
+      <rect x="62" y="162" width="142" height="46" fill="#cdc8bc" stroke="#888" stroke-width="0.8"/>
+      <!-- Door A -->
+      <rect x="113" y="170" width="30" height="38" fill="#282828" rx="1"/>
+      <circle cx="138" cy="189" r="2" fill="#b8742a"/>
+      <!-- Columns -->
+      <rect x="62" y="162" width="5" height="46" fill="#b8b3a8"/>
+      <rect x="199" y="162" width="5" height="46" fill="#b8b3a8"/>
+      <!-- Windows A -->
+      <rect x="30" y="138" width="34" height="28" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="47" y1="138" x2="47" y2="166" stroke="#888" stroke-width="0.5"/>
+      <rect x="212" y="138" width="34" height="28" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="229" y1="138" x2="229" y2="166" stroke="#888" stroke-width="0.5"/>
+
+      <!-- Entry gable Unit B -->
+      <polygon points="288,162 360,134 432,162" fill="#aaa59a" stroke="#888" stroke-width="1"/>
+      <rect x="288" y="162" width="144" height="46" fill="#cdc8bc" stroke="#888" stroke-width="0.8"/>
+      <rect x="340" y="170" width="30" height="38" fill="#282828" rx="1"/>
+      <circle cx="365" cy="189" r="2" fill="#b8742a"/>
+      <rect x="288" y="162" width="5" height="46" fill="#b8b3a8"/>
+      <rect x="427" y="162" width="5" height="46" fill="#b8b3a8"/>
+      <rect x="256" y="138" width="34" height="28" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="273" y1="138" x2="273" y2="166" stroke="#888" stroke-width="0.5"/>
+      <rect x="430" y="138" width="34" height="28" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="447" y1="138" x2="447" y2="166" stroke="#888" stroke-width="0.5"/>
+
+      <!-- Entry gable Unit C -->
+      <polygon points="516,162 588,134 660,162" fill="#aaa59a" stroke="#888" stroke-width="1"/>
+      <rect x="516" y="162" width="144" height="46" fill="#cdc8bc" stroke="#888" stroke-width="0.8"/>
+      <rect x="568" y="170" width="30" height="38" fill="#282828" rx="1"/>
+      <circle cx="593" cy="189" r="2" fill="#b8742a"/>
+      <rect x="516" y="162" width="5" height="46" fill="#b8b3a8"/>
+      <rect x="655" y="162" width="5" height="46" fill="#b8b3a8"/>
+      <rect x="480" y="138" width="34" height="28" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="497" y1="138" x2="497" y2="166" stroke="#888" stroke-width="0.5"/>
+      <rect x="663" y="138" width="34" height="28" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="680" y1="138" x2="680" y2="166" stroke="#888" stroke-width="0.5"/>
+
+      <!-- Porch steps -->
+      <rect x="58" y="204" width="152" height="5" fill="#b4b0a6"/>
+      <rect x="284" y="204" width="154" height="5" fill="#b4b0a6"/>
+      <rect x="512" y="204" width="154" height="5" fill="#b4b0a6"/>
+
+      <!-- Unit labels -->
+      <text x="133" y="228" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">UNIT A</text>
+      <text x="360" y="228" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">UNIT B</text>
+      <text x="587" y="228" text-anchor="middle" font-size="9" fill="#888" font-family="'Roboto Mono',monospace">UNIT C</text>
+
+      <!-- Width dimension -->
+      <line x1="20" y1="16" x2="700" y2="16" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="20" y1="11" x2="20" y2="21" stroke="#2e6b3e" stroke-width="1"/>
+      <line x1="700" y1="11" x2="700" y2="21" stroke="#2e6b3e" stroke-width="1"/>
+      <text x="360" y="12" text-anchor="middle" font-size="9" fill="#2e6b3e" font-family="'Roboto Mono',monospace">80′ — 0″  ONE CONTINUOUS RIDGE</text>
+    </svg>
+  </div>
+
+  <div class="draw" style="margin-top:16px">
+    <div class="draw-title">Rear Elevation · Three Rear Exit Doors · Three Patios</div>
+    <svg viewBox="0 0 720 200" width="100%" style="max-width:720px;display:block;margin:0 auto">
+      <rect x="0" y="0" width="720" height="200" fill="#edeae3"/>
+      <line x1="0" y1="172" x2="720" y2="172" stroke="#666" stroke-width="1.5"/>
+
+      <!-- Roof (reversed slope view) -->
+      <polygon points="20,84 360,46 700,84" fill="#b8b3a8" stroke="#888" stroke-width="1.2"/>
+      <!-- Wall -->
+      <rect x="20" y="84" width="680" height="88" fill="#d6d1c6" stroke="#888" stroke-width="1.2"/>
+      <line x1="20" y1="95" x2="700" y2="95" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="108" x2="700" y2="108" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="121" x2="700" y2="121" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="134" x2="700" y2="134" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="147" x2="700" y2="147" stroke="#c8c4ba" stroke-width="0.7"/>
+      <line x1="20" y1="160" x2="700" y2="160" stroke="#c8c4ba" stroke-width="0.7"/>
+
+      <!-- Unit divisions -->
+      <line x1="247" y1="84" x2="247" y2="172" stroke="#aaa" stroke-width="1" stroke-dasharray="3,2"/>
+      <line x1="473" y1="84" x2="473" y2="172" stroke="#aaa" stroke-width="1" stroke-dasharray="3,2"/>
+
+      <!-- Rear windows — bedroom -->
+      <rect x="40" y="100" width="46" height="38" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="63" y1="100" x2="63" y2="138" stroke="#888" stroke-width="0.5"/>
+      <rect x="160" y="100" width="46" height="38" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="183" y1="100" x2="183" y2="138" stroke="#888" stroke-width="0.5"/>
+      <rect x="265" y="100" width="46" height="38" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="288" y1="100" x2="288" y2="138" stroke="#888" stroke-width="0.5"/>
+      <rect x="410" y="100" width="46" height="38" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="433" y1="100" x2="433" y2="138" stroke="#888" stroke-width="0.5"/>
+      <rect x="490" y="100" width="46" height="38" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="513" y1="100" x2="513" y2="138" stroke="#888" stroke-width="0.5"/>
+      <rect x="636" y="100" width="46" height="38" fill="#b2cfe0" stroke="#888" stroke-width="0.8"/>
+      <line x1="659" y1="100" x2="659" y2="138" stroke="#888" stroke-width="0.5"/>
+
+      <!-- Rear doors -->
+      <rect x="105" y="128" width="28" height="44" fill="#282828" rx="1"/>
+      <rect x="332" y="128" width="28" height="44" fill="#282828" rx="1"/>
+      <rect x="559" y="128" width="28" height="44" fill="#282828" rx="1"/>
+
+      <!-- Patios (ground level) -->
+      <rect x="68" y="170" width="108" height="8" fill="#bfbbb0" stroke="#aaa" stroke-width="0.5"/>
+      <rect x="296" y="170" width="108" height="8" fill="#bfbbb0" stroke="#aaa" stroke-width="0.5"/>
+      <rect x="522" y="170" width="108" height="8" fill="#bfbbb0" stroke="#aaa" stroke-width="0.5"/>
+      <text x="122" y="190" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">PATIO A</text>
+      <text x="350" y="190" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">PATIO B</text>
+      <text x="576" y="190" text-anchor="middle" font-size="8" fill="#999" font-family="'Roboto Mono',monospace">PATIO C</text>
+    </svg>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     SQUARE FOOTAGE
+══════════════════════════════════ -->
+<section>
+  <div class="eyebrow">06 — Area Calculations</div>
+  <h2>Square Footage Summary</h2>
+
+  <table>
+    <thead><tr><th>Space</th><th>Dimensions</th><th class="nr">SF</th></tr></thead>
+    <tbody>
+      <tr><td>Living Room</td><td>13′-4″ × 11′</td><td class="nr">147</td></tr>
+      <tr><td>Kitchen + Dining combined</td><td>10′ × 15′</td><td class="nr">150</td></tr>
+      <tr><td>Bathroom</td><td>10′-6″ × 6′</td><td class="nr">63</td></tr>
+      <tr><td>Laundry Closet</td><td>5′ × 5′</td><td class="nr">25</td></tr>
+      <tr><td>Bedroom</td><td>13′ × 14′</td><td class="nr">182</td></tr>
+      <tr><td>Walk-in Closet</td><td>6′ × 8′</td><td class="nr">48</td></tr>
+      <tr><td>Interior Walls (approx 7%)</td><td>—</td><td class="nr">+43</td></tr>
+      <tr class="tot"><td><strong>Heated SF per Unit</strong></td><td>—</td><td class="nr"><strong>658 + 222 service = ≈ 880</strong></td></tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead><tr><th>Building Total</th><th class="nr">SF</th></tr></thead>
+    <tbody>
+      <tr><td>3 units × 880 SF heated</td><td class="nr">2,640</td></tr>
+      <tr><td>Covered porches (3 × 80 SF, unheated)</td><td class="nr">240</td></tr>
+      <tr><td>Rear patios, concrete (3 × 100 SF)</td><td class="nr">300</td></tr>
+      <tr><td>Total slab footprint</td><td class="nr">3,600</td></tr>
+      <tr><td>Driveway concrete (3 × 640 SF)</td><td class="nr">1,920</td></tr>
+      <tr class="tot"><td><strong>Total Impervious Surface (building + drives)</strong></td><td class="nr"><strong>5,520 SF</strong></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ══════════════════════════════════
+     COST ESTIMATE
+══════════════════════════════════ -->
+<section>
+  <div class="eyebrow">07 — Construction Cost</div>
+  <h2>Estimated Construction Cost</h2>
+  <p>All figures are budgetary estimates for Southern Illinois, mid-2025. General contractor overhead and profit are included. Architectural/engineering fees, permits, utility tap-ins, and land are excluded.</p>
+
+  <table>
+    <thead><tr><th>Line Item</th><th>Basis</th><th class="nr">Low</th><th class="nr">High</th></tr></thead>
+    <tbody>
+      <tr><td>Site prep, grading, erosion control</td><td>Lump</td><td class="nr">$6,000</td><td class="nr">$10,000</td></tr>
+      <tr><td>Concrete slab — building (3,600 SF)</td><td>$7–9/SF</td><td class="nr">$25,000</td><td class="nr">$32,000</td></tr>
+      <tr><td>Concrete — driveways + sidewalks + patios (2,220 SF)</td><td>$5–7/SF</td><td class="nr">$11,000</td><td class="nr">$15,500</td></tr>
+      <tr><td>Framing — walls, standard roof trusses, sheathing</td><td>$14–18/SF</td><td class="nr">$37,000</td><td class="nr">$47,000</td></tr>
+      <tr><td>Roofing — 30-yr architectural shingle (simple hip/gable)</td><td>$8,000–10,000/unit</td><td class="nr">$24,000</td><td class="nr">$30,000</td></tr>
+      <tr><td>Exterior — vinyl siding, soffit, fascia, trim</td><td>$7,000–9,500/unit</td><td class="nr">$21,000</td><td class="nr">$28,500</td></tr>
+      <tr><td>Windows + exterior doors (stock sizes)</td><td>$5,500–7,000/unit</td><td class="nr">$16,500</td><td class="nr">$21,000</td></tr>
+      <tr><td>Plumbing — rough + finish (stacked on party walls)</td><td>$10,000–13,000/unit</td><td class="nr">$30,000</td><td class="nr">$39,000</td></tr>
+      <tr><td>HVAC — heat pump per unit (mini-split or ducted)</td><td>$6,500–9,000/unit</td><td class="nr">$19,500</td><td class="nr">$27,000</td></tr>
+      <tr><td>Electrical — service entrance, rough, finish (3 meters)</td><td>$9,000–12,000/unit</td><td class="nr">$27,000</td><td class="nr">$36,000</td></tr>
+      <tr><td>Insulation — walls, ceiling, party walls (Rockwool)</td><td>$4,500–6,000/unit</td><td class="nr">$13,500</td><td class="nr">$18,000</td></tr>
+      <tr><td>Drywall — hang, tape, texture</td><td>$5,500–7,000/unit</td><td class="nr">$16,500</td><td class="nr">$21,000</td></tr>
+      <tr><td>Interior paint (2-color scheme)</td><td>$2,000–2,800/unit</td><td class="nr">$6,000</td><td class="nr">$8,400</td></tr>
+      <tr><td>LVP flooring throughout</td><td>$3.75–5.00/SF</td><td class="nr">$9,900</td><td class="nr">$13,200</td></tr>
+      <tr><td>Kitchen cabinets — stock + countertops (laminate)</td><td>$5,500–7,500/unit</td><td class="nr">$16,500</td><td class="nr">$22,500</td></tr>
+      <tr><td>Bathroom — fiberglass tub/shower unit, stock vanity</td><td>$3,500–5,000/unit</td><td class="nr">$10,500</td><td class="nr">$15,000</td></tr>
+      <tr><td>Interior doors (pre-hung, stock) + hardware</td><td>$2,800–3,800/unit</td><td class="nr">$8,400</td><td class="nr">$11,400</td></tr>
+      <tr><td>Appliances — range, fridge, dishwasher</td><td>$2,800–3,800/unit</td><td class="nr">$8,400</td><td class="nr">$11,400</td></tr>
+      <tr><td>Landscaping — minimal seed + grade</td><td>Lump</td><td class="nr">$3,000</td><td class="nr">$5,000</td></tr>
+      <tr><td>Contingency (10%)</td><td>On subtotal</td><td class="nr">$30,900</td><td class="nr">$41,290</td></tr>
+      <tr class="tot"><td colspan="2"><strong>TOTAL CONSTRUCTION COST</strong></td><td class="nr"><strong>$340,100</strong></td><td class="nr"><strong>$453,190</strong></td></tr>
+      <tr class="tot"><td colspan="2"><strong>Per Unit</strong></td><td class="nr"><strong>$113,400</strong></td><td class="nr"><strong>$151,100</strong></td></tr>
+      <tr class="tot"><td colspan="2"><strong>Per Heated SF</strong></td><td class="nr"><strong>$129/SF</strong></td><td class="nr"><strong>$172/SF</strong></td></tr>
+    </tbody>
+  </table>
+
+  <div class="note"><strong>All-in project budget</strong> (including A/E fees at 8%, permits, utility tap-ins): <strong>$390,000 – $510,000.</strong> Most Southern Illinois municipalities charge $2,500–$6,000 per tap-in for water and sewer. Budget accordingly before closing on land.</div>
+
+  <h3>Rental Yield Projection</h3>
+  <table>
+    <thead><tr><th>Scenario</th><th class="nr">Rent/Unit</th><th class="nr">Gross Annual</th><th class="nr">Gross Yield (mid cost)</th></tr></thead>
+    <tbody>
+      <tr><td>Entry level</td><td class="nr">$750/mo</td><td class="nr">$27,000</td><td class="nr">6.5%</td></tr>
+      <tr><td>Workforce market rate</td><td class="nr">$950/mo</td><td class="nr">$34,200</td><td class="nr">8.2%</td></tr>
+      <tr><td>Senior / premium finish</td><td class="nr">$1,100/mo</td><td class="nr">$39,600</td><td class="nr">9.5%</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ══════════════════════════════════
+     COST-SAVING RECOMMENDATIONS
+══════════════════════════════════ -->
+<section>
+  <div class="eyebrow">08 — Cost Savings</div>
+  <h2>Cost-Saving Recommendations</h2>
+  <p>These are the highest-leverage decisions. Each one either reduces labor hours, eliminates waste, or avoids a specialty trade.</p>
+
+  <ul class="savings-list">
+    <li>
+      <span><strong>Stack all plumbing on party walls.</strong> Both party walls carry the drain and supply for adjacent units. Total plumbing linear footage drops by roughly 30% versus distributed layouts. Single most impactful structural decision.</span>
+      <span class="savings-est">save $8K–$14K</span>
+    </li>
+    <li>
+      <span><strong>One continuous ridge, no valleys, no hips.</strong> A simple gable roof on a rectangular building is the cheapest roof a crew can build. Valleys and hips add labor, flashing, and leak risk. The entry porch gables are the only complexity and they're small.</span>
+      <span class="savings-est">save $6K–$12K</span>
+    </li>
+    <li>
+      <span><strong>Identical repeating floor plan.</strong> One set of drawings, one set of material orders, crews work the same layout three times in a row. Plumbers and electricians rough-in each unit faster than the last.</span>
+      <span class="savings-est">save $5K–$9K</span>
+    </li>
+    <li>
+      <span><strong>Fiberglass tub/shower unit over tile.</strong> A one-piece fiberglass shower surround installs in under an hour per unit and has zero grout maintenance for tenants or owners. Tile looks better but costs 3–4× more in labor and fails at grout lines within 5–7 years in rental use.</span>
+      <span class="savings-est">save $4K–$7K</span>
+    </li>
+    <li>
+      <span><strong>Stock cabinet sizes only.</strong> 12″, 15″, 18″, 24″, 36″ cabinet widths. Design the kitchen to fit stock sizes rather than ordering custom. Laminate countertop over granite. Tenants don't leave over kitchen finishes — they leave over poor maintenance.</span>
+      <span class="savings-est">save $3K–$6K</span>
+    </li>
+    <li>
+      <span><strong>LVP throughout, no tile, no carpet.</strong> Luxury vinyl plank in every room including bathroom. Eliminates tile labor, grout lines, and carpet replacement cycles. LVP in rental units lasts 10–15 years with normal use.</span>
+      <span class="savings-est">save $2K–$4K</span>
+    </li>
+    <li>
+      <span><strong>Mini-split heat pumps per unit.</strong> No ductwork in slab. Each unit gets a 1-ton or 1.5-ton mini-split. Tenants control their own unit, landlord has no HVAC shared system to maintain. All-electric qualifies for federal tax credits under IRA 25C.</span>
+      <span class="savings-est">save $2K–$5K vs. ducted</span>
+    </li>
+    <li>
+      <span><strong>Minimal roof penetrations.</strong> Combine plumbing vents where code allows. No skylights. No attic HVAC equipment. Fewer holes in the roof = lower long-term leak risk and lower framing cost.</span>
+      <span class="savings-est">save $1K–$3K</span>
+    </li>
+    <li>
+      <span><strong>Shared mailbox cluster at center.</strong> One cluster of three mailboxes at the center of the lot instead of three individual post-mounted boxes. Saves concrete and post work, and satisfies USPS cluster box requirements for new construction in many rural jurisdictions.</span>
+      <span class="savings-est">save $400–$800</span>
+    </li>
+    <li>
+      <span><strong>Seed, don't sod.</strong> Hydroseed the yard. In Southern Illinois you'll have grass in 4–6 weeks in the right season. Sod costs 4–6× more for the same result on a rental property.</span>
+      <span class="savings-est">save $1K–$3K</span>
+    </li>
+  </ul>
+
+  <h3>What NOT to Cut</h3>
+  <div class="grid2">
+    <div class="fi"><strong>Party wall insulation</strong><span>Rockwool in party walls is non-negotiable. Sound transmission between units is the #1 reason tenants don't renew in attached rentals.</span></div>
+    <div class="fi"><strong>Slab thickness and rebar</strong><span>Don't value-engineer the foundation. A 4″ slab with proper rebar and vapor barrier is the minimum. Slab failures are catastrophic and unrecoverable.</span></div>
+    <div class="fi"><strong>Exterior door quality</strong><span>Cheap exterior doors leak, warp, and get kicked in. Budget fiberglass entry doors with deadbolts on every unit.</span></div>
+    <div class="fi"><strong>Electrical panel capacity</strong><span>Each unit needs a 200-amp panel. EV chargers, mini-splits, and appliances draw more than older 100-amp service can handle. Future-proof once.</span></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     NEXT STEPS
+══════════════════════════════════ -->
+<section>
+  <div class="eyebrow">09 — Path Forward</div>
+  <h2>Next Steps</h2>
+
+  <div class="grid2">
+    <div class="fi"><strong>1. Verify zoning allows triplex</strong><span>Confirm R-2 or multifamily zoning and required setbacks for your specific parcel before any design investment.</span></div>
+    <div class="fi"><strong>2. Get a soil report</strong><span>Slab-on-grade requires confirmed bearing capacity. $1,500–2,500 before finalizing the foundation design.</span></div>
+    <div class="fi"><strong>3. Hire a residential draftsperson or architect</strong><span>A draftsperson (vs. full architect) can produce permit-ready drawings for a simple rectangle like this for $6,000–$12,000 total. Ask for IBC/IRC residential multifamily experience.</span></div>
+    <div class="fi"><strong>4. Get 3 GC bids</strong><span>Use this document as your scope basis. Local GCs in Marion, Carbondale, and Mt. Vernon cover the Southern IL market. Bids should be within 15% of each other for a simple project like this.</span></div>
+    <div class="fi"><strong>5. Construction-to-perm loan</strong><span>Contact Banterra Bank, First Mid Bank, or a regional credit union. Most require 20–25% down on investment property construction loans.</span></div>
+    <div class="fi"><strong>6. Landlord insurance before certificate of occupancy</strong><span>Commercial landlord policy (not homeowners) with separate dwelling endorsements per unit. Budget $2,500–$4,000/year for the triplex. Require tenants to carry renter's insurance as a lease condition.</span></div>
+  </div>
+
+  <hr class="rule">
+  <p class="fine" style="margin-top:20px">Preliminary architectural concept only. Not suitable for permit submittal. All cost figures are budgetary estimates and should be confirmed with licensed contractors and current material pricing. Winston Scott · Illinois Senior Benefit Services · June 2026</p>
+</section>
+
+</div>
+</body>
+</html>
